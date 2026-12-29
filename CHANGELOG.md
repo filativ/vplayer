@@ -1,5 +1,9 @@
 # Changelog VPlayer
 
+## 1.5.6 (29.12.2026)
++ Light: Alle Menüpunkte links sind wieder mit der Fernbedienung erreichbar
++ Light: Bildrate lässt sich unter „Wiedergabe“ abschalten
+
 ## 1.5.5 (29.12.2026)
 + Die App heißt jetzt „V Player“
 + „Light“ oder „Normal“: Auswahl nach dem Zugang, jederzeit änderbar
