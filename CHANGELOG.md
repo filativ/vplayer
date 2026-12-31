@@ -1,5 +1,8 @@
 # Changelog VPlayer
 
+## 1.5.7 (31.12.2026)
++ Sicherheit: Andere Apps können über V Player keine Installation mehr öffnen (betraf Android 12 und älter)
+
 ## 1.5.6 (29.12.2026)
 + Light: Alle Menüpunkte links sind wieder mit der Fernbedienung erreichbar
 + Light: Bildrate lässt sich unter „Wiedergabe“ abschalten
